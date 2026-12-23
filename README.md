@@ -11,7 +11,7 @@ Initialisation du projet : Samedi 17 septembre 2022
 - [ ] Rendre le site responsive.
 
 ## Utilisation
-[Lien du projet](https://xaedraz.github.io/Ares.me/)
+[Lien du projet](https://achilleblm.github.io/Ares.dev/)
 
 ## Contribution
 Ce projet est privée merci de ne rien modifier.
